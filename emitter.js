@@ -17,13 +17,7 @@ function createEmitter() {
       }
       listeners[event].push(callback);
 
-     
     },
-
-   
-
-  
-
     emit(event, data) {
       if (!listeners[event]) return;
 
@@ -31,8 +25,6 @@ function createEmitter() {
       for (let i = 0; i < fns.length; i++) {
         fns[i](data);
       }
-
-      
     },
   };
 }
